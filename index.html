@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokio Hotel | Официальный фан-сайт</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/color/96/000000/music.png">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <nav class="nav container">
+            <!-- Логотип -->
+            <a href="#" class="logo">
+                <i class="fas fa-guitar"></i>
+                <span class="logo-text">TOKIO <span class="logo-highlight">HOTEL</span></span>
+            </a>
+            
+            <!-- Навигационные ссылки -->
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Главная</a></li>
+                <li><a href="#about" class="nav-link">О группе</a></li>
+                <li><a href="#members" class="nav-link">Участники</a></li>
+                <li><a href="#discography" class="nav-link">Дискография</a></li>
+                <li><a href="#tour" class="nav-link">Концерты</a></li>
+            </ul>
+            
+            <!-- Кнопка для мобильных устройств -->
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <!-- Секция 1: Главный баннер -->
+        <section class="hero" id="home">
+            <div class="hero-content container">
+                <div class="hero-text">
+                    <h1 class="hero-title">TOKIO <span class="highlight">HOTEL</span></h1>
+                    <p class="hero-subtitle">Немецкая рок-группа, покорившая мир своим уникальным звучанием</p>
+                    <div class="hero-buttons">
+                        <a href="#discography" class="btn btn-primary">Слушать</a>
+                        <a href="#tour" class="btn btn-secondary">Концерты</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="tom.jpg" alt="Tokio Hotel на сцене">
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 2: О группе -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">О <span class="highlight">группе</span></h2>
+                    <p class="section-subtitle">История успеха немецкой рок-легенды</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-image">
+                        <img src="group.jpg" alt="Tokio Hotel студия">
+                    </div>
+                    <div class="about-text">
+                        <h3>Путь к успеху</h3>
+                        <p>Tokio Hotel — немецкая рок-группа, образованная в 2001 году в Магдебурге. Группа состоит из близнецов Билла и Тома Каулитцев, Георга Листинга и Густава Шефера.</p>
+                        
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">20+</span>
+                                <span class="stat-text">лет на сцене</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">10M+</span>
+                                <span class="stat-text">альбомов продано</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">40+</span>
+                                <span class="stat-text">стран тура</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">100+</span>
+                                <span class="stat-text">хитов</span>
+                            </div>
+                        </div>
+                        
+                        <p>Группа стала известна благодаря хиту "Durch den Monsun" в 2005 году. С тех пор они выпустили 7 студийных альбомов и получили более 50 музыкальных наград.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 3: Участники -->
+        <section class="members section" id="members">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Участники <span class="highlight">группы</span></h2>
+                    <p class="section-subtitle">Знакомство с музыкантами Tokio Hotel</p>
+                </div>
+                
+                <div class="members-grid">
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="bill.jpg" alt="Билл Каулитц">
+                            <div class="member-role">Вокал</div>
+                        </div>
+                        <div class="member-content">
+                            <h3 class="member-name">Билл Каулитц</h3>
+                            <p class="member-instrument">Главный вокалист, автор песен</p>
+                            <p class="member-bio">Родился 1 сентября 1989 года. Известен своим уникальным вокалом и ярким имиджем.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="tom1.jpg" alt="Том Каулитц">
+                            <div class="member-role">Гитара</div>
+                        </div>
+                        <div class="member-content">
+                            <h3 class="member-name">Том Каулитц</h3>
+                            <p class="member-instrument">Соло-гитара, бэк-вокал</p>
+                            <p class="member-bio">Брат-близнец Билла. Родился 1 сентября 1989 года. Основной гитарист и соавтор песен.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="georg.jpg" alt="Георг Листинг">
+                            <div class="member-role">Бас</div>
+                        </div>
+                        <div class="member-content">
+                            <h3 class="member-name">Георг Листинг</h3>
+                            <p class="member-instrument">Бас-гитара, клавиши</p>
+                            <p class="member-bio">Родился 31 марта 1987 года. Присоединился к группе в 2001 году.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="member-card">
+                        <div class="member-image">
+                            <img src="gustav.jpg" alt="Густав Шефер">
+                            <div class="member-role">Барабаны</div>
+                        </div>
+                        <div class="member-content">
+                            <h3 class="member-name">Густав Шефер</h3>
+                            <p class="member-instrument">Ударные, перкуссия</p>
+                            <p class="member-bio">Родился 8 сентября 1988 года. Барабанщик группы с момента её основания.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 4: Дискография -->
+        <section class="discography section" id="discography">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Дискогра<span class="highlight">фия</span></h2>
+                    <p class="section-subtitle">Лучшие альбомы и синглы Tokio Hotel</p>
+                </div>
+                
+                <div class="albums-grid">
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="shrei.jfif" alt="Schrei">
+                            <div class="album-year">2005</div>
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">Schrei</h3>
+                            <p class="album-desc">Дебютный студийный альбом. Включает хит "Durch den Monsun".</p>
+                            <div class="album-tracks">
+                                <span>12 треков</span>
+                                <span>•</span>
+                                <span>54 мин</span>
+                            </div>
+                            <button class="btn btn-album">Слушать</button>
+                        </div>
+                    </div>
+                    
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="zimmer.jpg" alt="Zimmer 483">
+                            <div class="album-year">2007</div>
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">Zimmer 483</h3>
+                            <p class="album-desc">Второй студийный альбом. Содержит синглы "Übers Ende der Welt" и "Spring nicht".</p>
+                            <div class="album-tracks">
+                                <span>14 треков</span>
+                                <span>•</span>
+                                <span>61 мин</span>
+                            </div>
+                            <button class="btn btn-album">Слушать</button>
+                        </div>
+                    </div>
+                    
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="humanoid.jpg" alt="Humanoid">
+                            <div class="album-year">2009</div>
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">Humanoid</h3>
+                            <p class="album-desc">Третий студийный альбом. Записан на английском и немецком языках.</p>
+                            <div class="album-tracks">
+                                <span>11 треков</span>
+                                <span>•</span>
+                                <span>48 мин</span>
+                            </div>
+                            <button class="btn btn-album">Слушать</button>
+                        </div>
+                    </div>
+                    
+                    <div class="album-card">
+                        <div class="album-cover">
+                            <img src="king.jfif" alt="Kings of Suburbia">
+                            <div class="album-year">2014</div>
+                        </div>
+                        <div class="album-info">
+                            <h3 class="album-title">Kings of Suburbia</h3>
+                            <p class="album-desc">Пятый студийный альбом. Первый после пятилетнего перерыва.</p>
+                            <div class="album-tracks">
+                                <span>16 треков</span>
+                                <span>•</span>
+                                <span>68 мин</span>
+                            </div>
+                            <button class="btn btn-album">Слушать</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="top-tracks">
+                    <h3 class="tracks-title">Популярные треки</h3>
+                    <div class="tracks-list">
+                        <div class="track">
+                            <span class="track-number">1</span>
+                            <span class="track-name">Durch den Monsun</span>
+                            <span class="track-duration">3:56</span>
+                        </div>
+                        <div class="track">
+                            <span class="track-number">2</span>
+                            <span class="track-name">Monsoon</span>
+                            <span class="track-duration">4:01</span>
+                        </div>
+                        <div class="track">
+                            <span class="track-number">3</span>
+                            <span class="track-name">Automatic</span>
+                            <span class="track-duration">3:28</span>
+                        </div>
+                        <div class="track">
+                            <span class="track-number">4</span>
+                            <span class="track-name">World Behind My Wall</span>
+                            <span class="track-duration">4:17</span>
+                        </div>
+                        <div class="track">
+                            <span class="track-number">5</span>
+                            <span class="track-name">Dark Side of the Sun</span>
+                            <span class="track-duration">3:45</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция 5: Концерты -->
+        <section class="tour section" id="tour">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Концерты и <span class="highlight">туры</span></h2>
+                    <p class="section-subtitle">Ближайшие выступления Tokio Hotel</p>
+                </div>
+                
+                <div class="tour-dates">
+                    <div class="tour-card">
+                        <div class="tour-date">
+                            <span class="date-day">15</span>
+                            <span class="date-month">ИЮН</span>
+                            <span class="date-year">2024</span>
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="tour-city">Берлин, Германия</h3>
+                            <p class="tour-venue">Мерседес-Бенц Арена</p>
+                            <p class="tour-time">Начало: 19:30</p>
+                        </div>
+                        <button class="btn btn-ticket">Купить билет</button>
+                    </div>
+                    
+                    <div class="tour-card">
+                        <div class="tour-date">
+                            <span class="date-day">22</span>
+                            <span class="date-month">ИЮН</span>
+                            <span class="date-year">2024</span>
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="tour-city">Москва, Россия</h3>
+                            <p class="tour-venue">ВТБ Арена</p>
+                            <p class="tour-time">Начало: 20:00</p>
+                        </div>
+                        <button class="btn btn-ticket">Купить билет</button>
+                    </div>
+                    
+                    <div class="tour-card">
+                        <div class="tour-date">
+                            <span class="date-day">05</span>
+                            <span class="date-month">ИЮЛ</span>
+                            <span class="date-year">2024</span>
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="tour-city">Париж, Франция</h3>
+                            <p class="tour-venue">АккорХотелс Арена</p>
+                            <p class="tour-time">Начало: 19:00</p>
+                        </div>
+                        <button class="btn btn-ticket">Купить билет</button>
+                    </div>
+                    
+                    <div class="tour-card">
+                        <div class="tour-date">
+                            <span class="date-day">18</span>
+                            <span class="date-month">ИЮЛ</span>
+                            <span class="date-year">2024</span>
+                        </div>
+                        <div class="tour-info">
+                            <h3 class="tour-city">Лондон, Великобритания</h3>
+                            <p class="tour-venue">The O2 Arena</p>
+                            <p class="tour-time">Начало: 20:30</p>
+                        </div>
+                        <button class="btn btn-ticket">Купить билет</button>
+                    </div>
+                </div>
+                
+                <div class="newsletter">
+                    <h3>Подпишитесь на рассылку</h3>
+                    <p>Получайте первыми информацию о новых концертах и релизах</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn btn-newsletter">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#" class="logo">
+                        <i class="fas fa-guitar"></i>
+                        <span class="logo-text">TOKIO <span class="logo-highlight">HOTEL</span></span>
+                    </a>
+                    <p class="footer-desc">Официальный фан-сайт немецкой рок-группы Tokio Hotel</p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-spotify"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home">Главная</a>
+                    <a href="#about">О группе</a>
+                    <a href="#members">Участники</a>
+                    <a href="#discography">Дискография</a>
+                    <a href="#tour">Концерты</a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Tokio Hotel Fan Site. Все права на музыку принадлежат Tokio Hotel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>// Инициализация при загрузке
+document.addEventListener('DOMContentLoaded', function() {
+    initNavigation();
+    initButtons();
+});
+
+// Навигация
+function initNavigation() {
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.querySelector('.nav-links');
+    
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        menuToggle.innerHTML = navLinks.classList.contains('active') 
+            ? '<i class="fas fa-times"></i>' 
+            : '<i class="fas fa-bars"></i>';
+    });
+    
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+        });
+    });
+    
+    const sections = document.querySelectorAll('section');
+    const navItems = document.querySelectorAll('.nav-link');
+    
+    window.addEventListener('scroll', () => {
+        let current = '';
+        
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            
+            if (pageYOffset >= (sectionTop - 200)) {
+                current = section.getAttribute('id');
+            }
+        });
+        
+        navItems.forEach(item => {
+            item.classList.remove('active');
+            if (item.getAttribute('href') === `#${current}`) {
+                item.classList.add('active');
+            }
+        });
+    });
+}
+
+// Обработка кнопок
+function initButtons() {
+    // Кнопки "Слушать"
+    document.querySelectorAll('.btn-album').forEach(button => {
+        button.addEventListener('click', function() {
+            const albumTitle = this.closest('.album-info').querySelector('.album-title').textContent;
+            alert(`Сейчас бы послушать альбом "${albumTitle}"! 🎵\n\nВ реальном сайте здесь был бы плеер.`);
+        });
+    });
+    
+    // Кнопки "Купить билет"
+    document.querySelectorAll('.btn-ticket').forEach(button => {
+        button.addEventListener('click', function() {
+            const city = this.closest('.tour-card').querySelector('.tour-city').textContent;
+            const date = this.closest('.tour-card').querySelector('.date-day').textContent;
+            const month = this.closest('.tour-card').querySelector('.date-month').textContent;
+            
+            alert(`Отличный выбор! Концерт в ${city} ${date} ${month}\n\nВ реальном сайте здесь была бы покупка билетов.`);
+        });
+    });
+    
+    // Форма рассылки
+    const newsletterForm = document.querySelector('.newsletter-form');
+    if (newsletterForm) {
+        newsletterForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            
+            if (email) {
+                alert(`Спасибо за подписку, ${email}!\nВы будете получать новости о Tokio Hotel.`);
+                this.reset();
+            }
+        });
+    }
+}
+
+// Эффекты при наведении
+document.querySelectorAll('.member-card, .album-card').forEach(card => {
+    card.addEventListener('mouseenter', function() {
+        this.style.transform = 'translateY(-10px)';
+    });
+    
+    card.addEventListener('mouseleave', function() {
+        this.style.transform = 'translateY(0)';
+    });
+});</script>
+</body>
+</html>
